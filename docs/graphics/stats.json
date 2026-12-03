@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "label": "přesnost",
-  "message": "92,2 % · 207 902 párů",
+  "message": "93,2 % · 207 741 párů",
   "color": "#A8E4FF",
-  "generated": "2026-12-01T21:51:03Z",
-  "acc50": 92.22,
-  "brier": 0.0601,
-  "pairs": 207902,
-  "wetShare": 0.0683,
+  "generated": "2026-12-03T02:56:43Z",
+  "acc50": 93.19,
+  "brier": 0.0525,
+  "pairs": 207741,
+  "wetShare": 0.0533,
   "windowDays": 7,
   "groundTruth": "METAR (bez trendových skupin), jinak radar > 0.05 mm/h"
 }
