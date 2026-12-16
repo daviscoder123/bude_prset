@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="940" height="470" viewBox="0 0 940 470" role="img" aria-label="Úspěšnost a Brierovo skóre podle horizontu předpovědi">
 <rect x="0" y="0" width="940" height="470" rx="0" fill="#0A1017"/>
 <text x="28" y="40" font-family="ui-sans-serif, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#E6EDF3" text-anchor="start" font-weight="600">Přesnost podle horizontu předpovědi</text>
-<text x="28" y="62" font-family="ui-sans-serif, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#8CA0B3" text-anchor="start">práh rozhodnutí 50 % · 204 383 párů · okno 0–12 h · vygenerováno 15. 12. 2026 23:40 UTC</text>
+<text x="28" y="62" font-family="ui-sans-serif, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#8CA0B3" text-anchor="start">práh rozhodnutí 50 % · 203 787 párů · okno 0–12 h · vygenerováno 16. 12. 2026 14:48 UTC</text>
 <line x1="78" y1="396.0" x2="862" y2="396.0" stroke="#1D2A38" stroke-width="1" stroke-linecap="round"/>
 <text x="66" y="400.0" font-family="ui-sans-serif, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#8CA0B3" text-anchor="end">40</text>
 <line x1="78" y1="296.0" x2="862" y2="296.0" stroke="#1D2A38" stroke-width="1" stroke-linecap="round"/>
@@ -26,40 +26,40 @@
 <text x="32" y="70" font-family="ui-sans-serif, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#A8E4FF" text-anchor="start" font-weight="600">úspěšnost (%)</text>
 <text x="908" y="70" font-family="ui-sans-serif, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#FFD98E" text-anchor="end" font-weight="600">Brier (×100)</text>
 <rect x="65.0" y="126.0" width="26" height="270.0" rx="3" fill="#223349"/>
-<rect x="130.33333333333331" y="127.60664989877921" width="26" height="268.3933501012208" rx="3" fill="#223349"/>
-<rect x="195.66666666666666" y="129.26299000061346" width="26" height="266.73700999938654" rx="3" fill="#223349"/>
-<rect x="261.0" y="130.83651309735598" width="26" height="265.163486902644" rx="3" fill="#223349"/>
-<rect x="326.3333333333333" y="132.4100361940985" width="26" height="263.5899638059015" rx="3" fill="#223349"/>
-<rect x="391.6666666666667" y="133.96699588982273" width="26" height="262.0330041101773" rx="3" fill="#223349"/>
-<rect x="457.0" y="135.62333599165697" width="26" height="260.376664008343" rx="3" fill="#223349"/>
-<rect x="522.3333333333333" y="137.21342248941784" width="26" height="258.78657751058216" rx="3" fill="#223349"/>
-<rect x="587.6666666666666" y="138.82007238819705" width="26" height="257.17992761180295" rx="3" fill="#223349"/>
-<rect x="653.0" y="140.37703208392122" width="26" height="255.62296791607878" rx="3" fill="#223349"/>
-<rect x="718.3333333333334" y="141.98368198270046" width="26" height="254.01631801729954" rx="3" fill="#223349"/>
-<rect x="783.6666666666666" y="143.5240782774063" width="26" height="252.4759217225937" rx="3" fill="#223349"/>
-<rect x="849.0" y="145.09760137414884" width="26" height="250.90239862585116" rx="3" fill="#223349"/>
-<circle cx="78.0" cy="187.9882215814981" r="3.5" fill="#A8E4FF" stroke="#0A1017" stroke-width="1.5"/>
-<text x="78.0" y="175.9882215814981" font-family="ui-sans-serif, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#E6EDF3" text-anchor="middle">82 %</text>
-<circle cx="143.33333333333331" cy="186.78005430757838" r="3.5" fill="#A8E4FF" stroke="#0A1017" stroke-width="1.5"/>
-<circle cx="208.66666666666666" cy="186.62965722801792" r="3.5" fill="#A8E4FF" stroke="#0A1017" stroke-width="1.5"/>
-<text x="208.66666666666666" y="174.62965722801792" font-family="ui-sans-serif, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#E6EDF3" text-anchor="middle">82 %</text>
-<circle cx="274.0" cy="187.26116559435317" r="3.5" fill="#A8E4FF" stroke="#0A1017" stroke-width="1.5"/>
-<circle cx="339.3333333333333" cy="186.98906623099163" r="3.5" fill="#A8E4FF" stroke="#0A1017" stroke-width="1.5"/>
-<text x="339.3333333333333" y="174.98906623099163" font-family="ui-sans-serif, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#E6EDF3" text-anchor="middle">82 %</text>
-<circle cx="404.6666666666667" cy="187.94058154235142" r="3.5" fill="#A8E4FF" stroke="#0A1017" stroke-width="1.5"/>
-<circle cx="470.0" cy="188.77989821882954" r="3.5" fill="#A8E4FF" stroke="#0A1017" stroke-width="1.5"/>
-<text x="470.0" y="176.77989821882954" font-family="ui-sans-serif, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#E6EDF3" text-anchor="middle">81 %</text>
-<circle cx="535.3333333333333" cy="188.4859190988223" r="3.5" fill="#A8E4FF" stroke="#0A1017" stroke-width="1.5"/>
-<circle cx="600.6666666666666" cy="188.74167579055833" r="3.5" fill="#A8E4FF" stroke="#0A1017" stroke-width="1.5"/>
-<text x="600.6666666666666" y="176.74167579055833" font-family="ui-sans-serif, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#E6EDF3" text-anchor="middle">81 %</text>
-<circle cx="666.0" cy="189.857318732586" r="3.5" fill="#A8E4FF" stroke="#0A1017" stroke-width="1.5"/>
-<circle cx="731.3333333333334" cy="190.71178925404274" r="3.5" fill="#A8E4FF" stroke="#0A1017" stroke-width="1.5"/>
-<text x="731.3333333333334" y="178.71178925404274" font-family="ui-sans-serif, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#E6EDF3" text-anchor="middle">81 %</text>
-<circle cx="796.6666666666666" cy="190.5679984255068" r="3.5" fill="#A8E4FF" stroke="#0A1017" stroke-width="1.5"/>
-<circle cx="862.0" cy="190.63295484552418" r="3.5" fill="#A8E4FF" stroke="#0A1017" stroke-width="1.5"/>
-<text x="862.0" y="178.63295484552418" font-family="ui-sans-serif, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#E6EDF3" text-anchor="middle">81 %</text>
-<polyline points="78.0,187.9882215814981 143.33333333333331,186.78005430757838 208.66666666666666,186.62965722801792 274.0,187.26116559435317 339.3333333333333,186.98906623099163 404.6666666666667,187.94058154235142 470.0,188.77989821882954 535.3333333333333,188.4859190988223 600.6666666666666,188.74167579055833 666.0,189.857318732586 731.3333333333334,190.71178925404274 796.6666666666666,190.5679984255068 862.0,190.63295484552418" fill="none" stroke="#A8E4FF" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="78.0,227.4939770566223 143.33333333333331,228.78886447790669 208.66666666666666,228.98053651266767 274.0,228.76371541008183 339.3333333333333,228.93799673243686 404.6666666666667,228.26065486725665 470.0,227.71724427480913 535.3333333333333,227.58679723502303 600.6666666666666,227.76448251432987 666.0,227.30175597745094 731.3333333333334,226.72062597809077 796.6666666666666,227.46092501476087 862.0,227.3760602059678" fill="none" stroke="#FFD98E" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+<rect x="130.33333333333331" y="127.6112956810631" width="26" height="268.3887043189369" rx="3" fill="#223349"/>
+<rect x="195.66666666666666" y="129.2059800664452" width="26" height="266.7940199335548" rx="3" fill="#223349"/>
+<rect x="261.0" y="130.75083056478405" width="26" height="265.24916943521595" rx="3" fill="#223349"/>
+<rect x="326.3333333333333" y="132.3455149501661" width="26" height="263.6544850498339" rx="3" fill="#223349"/>
+<rect x="391.6666666666667" y="133.9734219269103" width="26" height="262.0265780730897" rx="3" fill="#223349"/>
+<rect x="457.0" y="135.55149501661128" width="26" height="260.4485049833887" rx="3" fill="#223349"/>
+<rect x="522.3333333333333" y="137.19601328903656" width="26" height="258.80398671096344" rx="3" fill="#223349"/>
+<rect x="587.6666666666666" y="138.75747508305648" width="26" height="257.2425249169435" rx="3" fill="#223349"/>
+<rect x="653.0" y="140.40199335548172" width="26" height="255.59800664451828" rx="3" fill="#223349"/>
+<rect x="718.3333333333334" y="142.06312292358805" width="26" height="253.93687707641195" rx="3" fill="#223349"/>
+<rect x="783.6666666666666" y="143.69102990033224" width="26" height="252.30897009966776" rx="3" fill="#223349"/>
+<rect x="849.0" y="145.28571428571428" width="26" height="250.71428571428572" rx="3" fill="#223349"/>
+<circle cx="78.0" cy="185.51642672572902" r="3.5" fill="#A8E4FF" stroke="#0A1017" stroke-width="1.5"/>
+<text x="78.0" y="173.51642672572902" font-family="ui-sans-serif, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#E6EDF3" text-anchor="middle">82 %</text>
+<circle cx="143.33333333333331" cy="183.9185492356254" r="3.5" fill="#A8E4FF" stroke="#0A1017" stroke-width="1.5"/>
+<circle cx="208.66666666666666" cy="182.94975406263626" r="3.5" fill="#A8E4FF" stroke="#0A1017" stroke-width="1.5"/>
+<text x="208.66666666666666" y="170.94975406263626" font-family="ui-sans-serif, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#E6EDF3" text-anchor="middle">83 %</text>
+<circle cx="274.0" cy="183.04909819639275" r="3.5" fill="#A8E4FF" stroke="#0A1017" stroke-width="1.5"/>
+<circle cx="339.3333333333333" cy="182.18951612903226" r="3.5" fill="#A8E4FF" stroke="#0A1017" stroke-width="1.5"/>
+<text x="339.3333333333333" y="170.18951612903226" font-family="ui-sans-serif, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#E6EDF3" text-anchor="middle">83 %</text>
+<circle cx="404.6666666666667" cy="182.37631545581337" r="3.5" fill="#A8E4FF" stroke="#0A1017" stroke-width="1.5"/>
+<circle cx="470.0" cy="182.42132789080938" r="3.5" fill="#A8E4FF" stroke="#0A1017" stroke-width="1.5"/>
+<text x="470.0" y="170.42132789080938" font-family="ui-sans-serif, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#E6EDF3" text-anchor="middle">83 %</text>
+<circle cx="535.3333333333333" cy="181.78305519897305" r="3.5" fill="#A8E4FF" stroke="#0A1017" stroke-width="1.5"/>
+<circle cx="600.6666666666666" cy="181.39971587240092" r="3.5" fill="#A8E4FF" stroke="#0A1017" stroke-width="1.5"/>
+<text x="600.6666666666666" y="169.39971587240092" font-family="ui-sans-serif, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#E6EDF3" text-anchor="middle">83 %</text>
+<circle cx="666.0" cy="182.1116526938324" r="3.5" fill="#A8E4FF" stroke="#0A1017" stroke-width="1.5"/>
+<circle cx="731.3333333333334" cy="182.34787728135018" r="3.5" fill="#A8E4FF" stroke="#0A1017" stroke-width="1.5"/>
+<text x="731.3333333333334" y="170.34787728135018" font-family="ui-sans-serif, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#E6EDF3" text-anchor="middle">83 %</text>
+<circle cx="796.6666666666666" cy="181.52241753900853" r="3.5" fill="#A8E4FF" stroke="#0A1017" stroke-width="1.5"/>
+<circle cx="862.0" cy="180.9069104883058" r="3.5" fill="#A8E4FF" stroke="#0A1017" stroke-width="1.5"/>
+<text x="862.0" y="168.9069104883058" font-family="ui-sans-serif, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#E6EDF3" text-anchor="middle">83 %</text>
+<polyline points="78.0,185.51642672572902 143.33333333333331,183.9185492356254 208.66666666666666,182.94975406263626 274.0,183.04909819639275 339.3333333333333,182.18951612903226 404.6666666666667,182.37631545581337 470.0,182.42132789080938 535.3333333333333,181.78305519897305 600.6666666666666,181.39971587240092 666.0,182.1116526938324 731.3333333333334,182.34787728135018 796.6666666666666,181.52241753900853 862.0,180.9069104883058" fill="none" stroke="#A8E4FF" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="78.0,232.47590254706535 143.33333333333331,234.58169214581915 208.66666666666666,236.36427868750388 274.0,237.08697895791582 339.3333333333333,238.21780493951616 404.6666666666667,239.05351084062383 470.0,239.7949001849608 535.3333333333333,240.33251091142492 600.6666666666666,242.00743897714062 666.0,242.52433612790017 731.3333333333334,242.74003794073394 796.6666666666666,244.00630456251233 862.0,244.77210892466707" fill="none" stroke="#FFD98E" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
 <text x="874" y="400.0" font-family="ui-sans-serif, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#8CA0B3" text-anchor="start">0</text>
 <text x="874" y="340.0" font-family="ui-sans-serif, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#8CA0B3" text-anchor="start">5</text>
 <text x="874" y="280.0" font-family="ui-sans-serif, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#8CA0B3" text-anchor="start">10</text>
